@@ -1,0 +1,14 @@
+{
+  "media": {
+    "image": "image.jpeg",
+    "status": "on"
+  },
+  "group": {
+    "newSubject": "يلا وداعا"
+  },
+  "video": {
+    "file": "Gojo.mp4",
+    "status": "on"
+  },
+  "reaction": "🌌"
+}
